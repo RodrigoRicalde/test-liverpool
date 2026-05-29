@@ -24,9 +24,9 @@ public class FunctionalTests extends BaseTest {
         System.out.println("La pagina cargo correctamente");
 
         //Login
-        //loginPage.login("Prueba102@correo.com", "12345");
-        //System.out.println("Login ejecutado");
-        //loginPage.clickLogo();
+        loginPage.login("Prueba102@correo.com", "12345");
+        System.out.println("Login ejecutado");
+        loginPage.clickLogo();
 
         //Buscar Botas Hombre
         homePage.clickCategorias();

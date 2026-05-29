@@ -7,7 +7,7 @@ import pages.homePage;
 
 public class NegativeTest extends BaseTest {
     @Test
-    public void invalidProductSearchTest() {
+    public void invalidProduct() {
 
         homePage homePage = new homePage(driver);
 
