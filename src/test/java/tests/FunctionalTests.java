@@ -1,6 +1,9 @@
 package tests;
 
 import base.BaseTest;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pages.busquedaProductos;
@@ -8,11 +11,13 @@ import pages.homePage;
 import pages.loginPage;
 import pages.productPage;
 
+import java.time.Duration;
+
 
 public class FunctionalTests extends BaseTest {
 
     @Test
-    public void liverpoolProducts() throws InterruptedException {
+    public void liverpoolProducts(){
 
         String url = driver.getCurrentUrl();
         homePage homePage = new homePage(driver);
@@ -24,7 +29,7 @@ public class FunctionalTests extends BaseTest {
         System.out.println("La pagina cargo correctamente");
 
         //Login
-        loginPage.login("Prueba102@correo.com", "12345");
+        loginPage.login("Prueba109@correo.com", "12345");
         System.out.println("Login ejecutado");
         loginPage.clickLogo();
 
